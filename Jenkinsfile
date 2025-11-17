@@ -34,3 +34,9 @@ pipeline {
     failure { echo 'Pipeline failed' }
   }
 }
+
+stage('Extra') {
+  steps {
+    echo 'Extra stage in feature branch'
+  }
+}
